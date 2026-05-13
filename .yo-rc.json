@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.14.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "gestor-comex",
+    "libraryId": "01c7bbb2-23e9-48a9-83fc-2f9edab1e39f",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "gestorComex",
+    "solutionShortDescription": "gestorComex description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

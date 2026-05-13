@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "gestor-comex-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/gestorComex/GestorComexWebPart.js",
+          "manifest": "./src/webparts/gestorComex/GestorComexWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "GestorComexWebPartStrings": "lib/webparts/gestorComex/loc/{locale}.js"
+  }
+}

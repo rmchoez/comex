@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "gestor-comex-client-side-solution",
+    "id": "01c7bbb2-23e9-48a9-83fc-2f9edab1e39f",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "gestorComex description"
+      },
+      "longDescription": {
+        "default": "gestorComex description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "gestor-comex Feature",
+        "description": "The feature that activates elements of the gestor-comex solution.",
+        "id": "6715d5a2-f28c-49db-845d-dc1106ce39b9",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/gestor-comex.sppkg"
+  }
+}
